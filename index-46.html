@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="We buy used furniture across UAE. Fast pickup, fair prices, WhatsApp quote in minutes. Dubai, Sharjah, Ajman, Abu Dhabi.">
+<title>Sell Your Used Furniture Fast — UAE Wide Pickup</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0e0f10;
+    --bg-2:#141517;
+    --ink:#0b0b0c;
+    --paper:#f6f5f1;
+    --paper-2:#ecebe5;
+    --line:#1f2023;
+    --line-soft:#e3e1d8;
+    --mute:#8c8c8c;
+    --mute-dark:#a7a5a0;
+    --green:#1dbf63;
+    --green-deep:#149e51;
+    --gold:#c9a25b;
+    --shadow: 0 30px 60px -25px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter Tight',system-ui,sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+  .serif{font-family:'Instrument Serif',serif;font-weight:400;letter-spacing:-.01em}
+  .italic{font-style:italic}
+
+  /* ====== TOP BAR ====== */
+  .topbar{
+    background:#0a0a0b;color:#d8d8d4;font-size:13px;
+    border-bottom:1px solid #1c1c1f;
+  }
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:10px;padding-bottom:10px;gap:16px;flex-wrap:wrap}
+  .topbar .dot{width:6px;height:6px;background:var(--green);border-radius:50%;display:inline-block;margin-right:8px;box-shadow:0 0 0 4px rgba(29,191,99,.18)}
+  .topbar a.phone{font-weight:700;color:#fff;letter-spacing:.01em}
+  .topbar .row{display:flex;align-items:center;gap:18px}
+
+  /* ====== NAV ====== */
+  nav.nav{
+    background:#0e0f10;color:#fff;
+    position:sticky;top:0;z-index:50;
+    border-bottom:1px solid #1c1c1f;
+  }
+  nav.nav .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:18px;padding-bottom:18px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;letter-spacing:-.01em}
+  .logo .mark{
+    width:34px;height:34px;border-radius:8px;
+    background:linear-gradient(135deg,#1dbf63,#149e51);
+    display:grid;place-items:center;color:#0a0a0b;font-weight:900;
+    box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);
+  }
+  .logo small{display:block;font-size:10px;font-weight:500;color:#a7a5a0;letter-spacing:.18em;text-transform:uppercase;margin-top:1px}
+  .nav-links{display:flex;gap:28px;font-size:14px;color:#cfcfca}
+  .nav-links a:hover{color:#fff}
+  .nav-cta{display:flex;gap:10px;align-items:center}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:12px 18px;border-radius:10px;font-weight:600;font-size:14px;
+    transition:transform .15s ease, background .15s ease, box-shadow .15s ease;
+    cursor:pointer;border:none;
+  }
+  .btn-wa{background:var(--green);color:#fff}
+  .btn-wa:hover{background:var(--green-deep);transform:translateY(-1px)}
+  .btn-call{background:#fff;color:#0b0b0c}
+  .btn-call:hover{transform:translateY(-1px)}
+  .btn-ghost{background:transparent;color:#fff;border:1px solid #2a2b2e}
+  .btn-ghost:hover{border-color:#444;background:#161719}
+  @media(max-width:820px){
+    .nav-links{display:none}
+    .nav-cta .btn-call{display:none}
+  }
+
+  /* ====== HERO ====== */
+  .hero{background:#0e0f10;color:#fff;padding:64px 0 90px;position:relative;overflow:hidden}
+  .hero::before{
+    content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(800px 400px at 85% 10%, rgba(29,191,99,.08), transparent 60%),
+      radial-gradient(600px 300px at 10% 90%, rgba(255,255,255,.04), transparent 60%);
+    pointer-events:none;
+  }
+  .hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center;position:relative}
+  .hero h1{
+    font-size:clamp(40px,6.4vw,76px);
+    line-height:.98;font-weight:800;letter-spacing:-.035em;margin-bottom:22px;
+  }
+  .hero h1 .hl{color:#1dbf63;font-family:'Instrument Serif',serif;font-weight:400;font-style:italic;letter-spacing:-.01em}
+  .hero p.sub{font-size:clamp(16px,1.6vw,19px);color:#bcbcb6;max-width:520px;margin-bottom:32px}
+  .pill{
+    display:inline-flex;align-items:center;gap:8px;
+    background:rgba(29,191,99,.1);border:1px solid rgba(29,191,99,.25);
+    color:#7fe1a8;padding:7px 14px;border-radius:100px;font-size:13px;font-weight:500;
+    margin-bottom:26px;
+  }
+  .pill .live{width:7px;height:7px;background:#1dbf63;border-radius:50%;animation:pulse 1.6s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+  .hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:36px}
+  .hero-ctas .btn{padding:16px 22px;font-size:15px}
+  .hero-ctas .btn-wa{box-shadow:0 12px 30px -10px rgba(29,191,99,.6)}
+
+  .trust-row{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:18px;
+    padding-top:30px;border-top:1px solid #1d1e21;
+  }
+  .trust-row .item .k{font-family:'Instrument Serif',serif;font-size:28px;color:#1dbf63;line-height:1;margin-bottom:4px}
+  .trust-row .item .v{font-size:12px;color:#a3a39e;text-transform:uppercase;letter-spacing:.08em}
+
+  .hero-visual{position:relative}
+  .hero-card{
+    background:#fff;border-radius:18px;padding:18px;color:#0b0b0c;
+    box-shadow:0 40px 80px -30px rgba(0,0,0,.6);
+    transform:rotate(-1.5deg);
+  }
+  .hero-card img{border-radius:10px;width:100%;height:340px;object-fit:cover}
+  .hero-card .meta{display:flex;justify-content:space-between;align-items:center;margin-top:14px;font-size:13px}
+  .hero-card .meta b{font-weight:700}
+  .hero-card .meta .ok{color:var(--green-deep);font-weight:600}
+  .hero-float{
+    position:absolute;background:#fff;color:#0b0b0c;border-radius:14px;
+    padding:14px 16px;box-shadow:0 20px 40px -15px rgba(0,0,0,.5);
+    font-size:13px;display:flex;align-items:center;gap:12px;
+  }
+  .hero-float.f1{top:-22px;left:-30px;transform:rotate(3deg)}
+  .hero-float.f2{bottom:-18px;right:-20px;transform:rotate(-2deg)}
+  .hero-float .av{width:36px;height:36px;border-radius:50%;background:#1dbf63;color:#fff;display:grid;place-items:center;font-weight:700}
+  .hero-float .av.gold{background:#c9a25b}
+  .hero-float small{display:block;color:#888;font-size:11px}
+
+  @media(max-width:900px){
+    .hero{padding:48px 0 80px}
+    .hero .grid{grid-template-columns:1fr;gap:50px}
+    .hero-visual{order:-1}
+    .hero-card img{height:260px}
+    .hero-float.f1{left:-10px}
+    .hero-float.f2{right:-10px}
+    .trust-row{grid-template-columns:repeat(2,1fr);gap:20px}
+  }
+
+  /* ====== STRIP ====== */
+  .strip{background:#0a0a0b;color:#9c9c98;padding:18px 0;font-size:13px;border-top:1px solid #1c1c1f;border-bottom:1px solid #1c1c1f;overflow:hidden}
+  .strip-track{display:flex;gap:48px;white-space:nowrap;animation:scroll 30s linear infinite}
+  .strip-track span{display:inline-flex;align-items:center;gap:12px}
+  .strip-track .sep{color:#1dbf63}
+  @keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  /* ====== SECTION BASE ====== */
+  section{padding:90px 0}
+  .section-head{margin-bottom:50px;max-width:760px}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;font-size:12px;
+    text-transform:uppercase;letter-spacing:.16em;color:var(--mute);
+    margin-bottom:14px;font-weight:600;
+  }
+  .eyebrow::before{content:"";width:24px;height:1px;background:var(--mute)}
+  h2.title{
+    font-size:clamp(34px,4.6vw,56px);
+    line-height:1;letter-spacing:-.03em;font-weight:800;margin-bottom:16px;
+  }
+  h2.title .hl{font-family:'Instrument Serif',serif;font-weight:400;font-style:italic;color:#149e51;letter-spacing:-.01em}
+  .section-head p{color:#5a5a55;font-size:17px;max-width:600px}
+
+  /* ====== WHAT WE BUY ====== */
+  .buy-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .buy{
+    position:relative;border-radius:16px;overflow:hidden;
+    aspect-ratio:1/1.05;background:#222;
+    transition:transform .35s ease;cursor:pointer;
+  }
+  .buy:hover{transform:translateY(-4px)}
+  .buy img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+  .buy:hover img{transform:scale(1.05)}
+  .buy::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(to top, rgba(0,0,0,.85) 0%, rgba(0,0,0,.1) 50%, transparent 100%);
+  }
+  .buy .label{
+    position:absolute;left:18px;right:18px;bottom:18px;z-index:2;color:#fff;
+  }
+  .buy .label h3{font-size:20px;font-weight:700;letter-spacing:-.01em;margin-bottom:4px}
+  .buy .label span{font-size:12px;color:#cfcfcf;text-transform:uppercase;letter-spacing:.1em}
+  .buy .tag{
+    position:absolute;top:14px;left:14px;z-index:2;
+    background:rgba(255,255,255,.95);color:#0b0b0c;
+    font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;
+    padding:6px 10px;border-radius:6px;
+  }
+  @media(max-width:900px){
+    .buy-grid{grid-template-columns:repeat(2,1fr)}
+  }
+
+  /* ====== HOW IT WORKS ====== */
+  .how{background:#0e0f10;color:#fff}
+  .how .section-head p{color:#a3a39e}
+  .how h2.title .hl{color:#1dbf63}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;position:relative}
+  .step{
+    background:#16171a;border:1px solid #22232680;border-radius:18px;padding:32px;
+    position:relative;transition:border-color .25s ease;
+  }
+  .step:hover{border-color:#1dbf6340}
+  .step .num{
+    font-family:'Instrument Serif',serif;font-size:80px;line-height:.8;color:#1dbf63;
+    margin-bottom:24px;letter-spacing:-.02em;
+  }
+  .step h3{font-size:22px;font-weight:700;margin-bottom:10px;letter-spacing:-.01em}
+  .step p{color:#a3a39e;font-size:15px}
+  .step .ico{
+    position:absolute;top:32px;right:32px;width:42px;height:42px;border-radius:10px;
+    background:#1d1e21;display:grid;place-items:center;color:#1dbf63;
+  }
+  .how-cta{
+    margin-top:50px;text-align:center;
+    padding:36px;border-radius:18px;
+    background:linear-gradient(135deg,#16171a,#1c1d20);
+    border:1px solid #22232680;
+  }
+  .how-cta h4{font-size:24px;font-weight:700;margin-bottom:8px;letter-spacing:-.01em}
+  .how-cta p{color:#a3a39e;margin-bottom:20px}
+  @media(max-width:820px){
+    .steps{grid-template-columns:1fr;gap:16px}
+  }
+
+  /* ====== WHY US ====== */
+  .why{background:var(--paper)}
+  .why-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:start}
+  .why-feat{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .feat{
+    background:#fff;border:1px solid var(--line-soft);border-radius:14px;padding:24px;
+    transition:transform .2s ease, box-shadow .2s ease;
+  }
+  .feat:hover{transform:translateY(-3px);box-shadow:0 20px 40px -25px rgba(0,0,0,.2)}
+  .feat .ico{
+    width:42px;height:42px;border-radius:10px;background:#0e0f10;color:#1dbf63;
+    display:grid;place-items:center;margin-bottom:16px;
+  }
+  .feat h4{font-size:16px;font-weight:700;margin-bottom:6px;letter-spacing:-.01em}
+  .feat p{font-size:14px;color:#6a6a65;line-height:1.5}
+  .why-side .quote-card{
+    background:#0e0f10;color:#fff;border-radius:18px;padding:32px;
+    box-shadow:var(--shadow);
+  }
+  .why-side .quote-card .stars{color:#c9a25b;font-size:18px;margin-bottom:14px;letter-spacing:2px}
+  .why-side .quote-card blockquote{
+    font-family:'Instrument Serif',serif;font-size:26px;line-height:1.25;
+    letter-spacing:-.01em;margin-bottom:24px;
+  }
+  .why-side .quote-card .who{display:flex;align-items:center;gap:12px;font-size:14px}
+  .why-side .quote-card .who .av{width:42px;height:42px;border-radius:50%;background:#1dbf63;color:#fff;display:grid;place-items:center;font-weight:700}
+  .why-side .quote-card .who small{display:block;color:#a3a39e;font-size:12px;margin-top:2px}
+  .why-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+  .why-stats .s{background:#fff;border:1px solid var(--line-soft);border-radius:12px;padding:18px;text-align:center}
+  .why-stats .s b{display:block;font-family:'Instrument Serif',serif;font-size:32px;color:#149e51;line-height:1;margin-bottom:4px}
+  .why-stats .s span{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:#888}
+  @media(max-width:900px){
+    .why-grid{grid-template-columns:1fr;gap:40px}
+    .why-feat{grid-template-columns:1fr}
+  }
+
+  /* ====== TRANSFORM ====== */
+  .transform{background:#0e0f10;color:#fff;padding:90px 0}
+  .transform h2.title .hl{color:#1dbf63}
+  .transform .section-head p{color:#a3a39e}
+  .ba-wrap{
+    position:relative;border-radius:20px;overflow:hidden;
+    aspect-ratio:16/9;user-select:none;cursor:ew-resize;
+    box-shadow:var(--shadow);
+  }
+  .ba-wrap img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .ba-after{clip-path:inset(0 0 0 50%)}
+  .ba-handle{
+    position:absolute;top:0;bottom:0;left:50%;width:3px;background:#fff;
+    transform:translateX(-50%);pointer-events:none;
+    box-shadow:0 0 0 1px rgba(0,0,0,.1);
+  }
+  .ba-handle::before{
+    content:"⇄";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+    width:48px;height:48px;border-radius:50%;background:#fff;color:#0e0f10;
+    display:grid;place-items:center;font-weight:700;font-size:18px;
+    box-shadow:0 6px 18px rgba(0,0,0,.35);
+  }
+  .ba-label{
+    position:absolute;top:18px;background:rgba(14,15,16,.85);color:#fff;
+    padding:8px 14px;border-radius:100px;font-size:12px;letter-spacing:.1em;
+    text-transform:uppercase;font-weight:600;backdrop-filter:blur(6px);
+  }
+  .ba-label.before{left:18px}
+  .ba-label.after{right:18px;background:rgba(29,191,99,.95)}
+
+  /* ====== REVIEWS ====== */
+  .reviews{background:var(--paper-2)}
+  .review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .rev{
+    background:#fff;border-radius:16px;padding:28px;
+    border:1px solid var(--line-soft);
+    display:flex;flex-direction:column;gap:14px;
+  }
+  .rev .stars{color:#c9a25b;letter-spacing:2px}
+  .rev p{font-size:15.5px;line-height:1.55;color:#333;flex:1}
+  .rev .who{display:flex;align-items:center;gap:12px;border-top:1px solid var(--line-soft);padding-top:14px}
+  .rev .who .av{width:40px;height:40px;border-radius:50%;background:#0e0f10;color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px}
+  .rev .who b{font-size:14px;display:block}
+  .rev .who small{color:#888;font-size:12px}
+  .review-badge{
+    display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line-soft);
+    border-radius:100px;padding:8px 16px;font-size:13px;margin-bottom:18px;
+  }
+  .review-badge .stars{color:#c9a25b}
+  @media(max-width:900px){
+    .review-grid{grid-template-columns:1fr;gap:14px}
+  }
+
+  /* ====== AREAS ====== */
+  .areas{background:#fff}
+  .areas-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+  .area-list{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .area{
+    display:flex;align-items:center;justify-content:space-between;
+    background:var(--paper);border:1px solid var(--line-soft);
+    padding:18px 22px;border-radius:12px;font-weight:600;font-size:16px;
+    transition:all .2s ease;
+  }
+  .area:hover{background:#0e0f10;color:#fff;border-color:#0e0f10}
+  .area:hover .chk{background:#1dbf63;color:#fff}
+  .area .chk{
+    width:24px;height:24px;border-radius:50%;background:#fff;color:#1dbf63;
+    display:grid;place-items:center;font-size:13px;font-weight:700;
+    border:1px solid var(--line-soft);
+    transition:all .2s ease;
+  }
+  .area-map{
+    background:linear-gradient(135deg,#0e0f10,#1c1d20);border-radius:18px;
+    padding:36px;color:#fff;position:relative;overflow:hidden;
+    aspect-ratio:1/.85;
+  }
+  .area-map::before{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(circle at 70% 30%, rgba(29,191,99,.15), transparent 50%);
+  }
+  .area-map .m-eyebrow{font-size:12px;color:#a3a39e;letter-spacing:.18em;text-transform:uppercase;margin-bottom:12px}
+  .area-map h3{font-family:'Instrument Serif',serif;font-size:42px;line-height:1;letter-spacing:-.02em;margin-bottom:24px}
+  .area-map h3 i{color:#1dbf63}
+  .area-map .pin-list{display:flex;flex-direction:column;gap:14px;position:relative}
+  .area-map .pin{display:flex;align-items:center;gap:12px;font-size:15px}
+  .area-map .pin .dot{width:8px;height:8px;background:#1dbf63;border-radius:50%;box-shadow:0 0 0 4px rgba(29,191,99,.18)}
+  @media(max-width:900px){
+    .areas-grid{grid-template-columns:1fr;gap:40px}
+    .area-map{aspect-ratio:auto;padding:28px}
+  }
+
+  /* ====== FINAL CTA ====== */
+  .final{background:#0e0f10;color:#fff;padding:90px 0;position:relative;overflow:hidden}
+  .final::before{
+    content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(700px 350px at 90% 10%, rgba(29,191,99,.15), transparent 60%),
+      radial-gradient(500px 250px at 10% 90%, rgba(201,162,91,.06), transparent 60%);
+  }
+  .final .wrap{position:relative}
+  .final-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+  .final h2{font-size:clamp(40px,5.6vw,68px);line-height:.98;letter-spacing:-.03em;font-weight:800;margin-bottom:20px}
+  .final h2 .hl{font-family:'Instrument Serif',serif;font-weight:400;font-style:italic;color:#1dbf63}
+  .final p.lead{color:#bcbcb6;font-size:17px;margin-bottom:28px;max-width:480px}
+  .final-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:30px}
+  .final-ctas .btn{padding:18px 24px;font-size:16px}
+  .final-meta{display:flex;gap:24px;flex-wrap:wrap;font-size:14px;color:#a3a39e}
+  .final-meta span{display:flex;align-items:center;gap:8px}
+  .final-meta .d{width:6px;height:6px;background:#1dbf63;border-radius:50%}
+
+  .form-card{
+    background:#fff;color:#0b0b0c;border-radius:20px;padding:32px;
+    box-shadow:0 40px 80px -30px rgba(0,0,0,.6);
+  }
+  .form-card h3{font-size:22px;font-weight:700;margin-bottom:6px;letter-spacing:-.01em}
+  .form-card .lab{font-size:13px;color:#777;margin-bottom:22px;display:block}
+  .form-card label{display:block;font-size:13px;font-weight:600;margin-bottom:6px;color:#444;margin-top:14px}
+  .form-card input, .form-card select, .form-card textarea{
+    width:100%;padding:13px 14px;border:1px solid #e0ddd2;border-radius:10px;
+    font-family:inherit;font-size:14.5px;background:#faf9f5;
+    transition:border-color .2s ease;
+  }
+  .form-card input:focus, .form-card select:focus, .form-card textarea:focus{
+    outline:none;border-color:#1dbf63;background:#fff;
+  }
+  .form-card textarea{resize:vertical;min-height:80px}
+  .form-card .submit{
+    margin-top:20px;width:100%;background:#1dbf63;color:#fff;
+    padding:16px;border-radius:12px;font-weight:700;font-size:15px;
+    cursor:pointer;border:none;transition:background .2s ease;
+  }
+  .form-card .submit:hover{background:#149e51}
+  .form-card .or{
+    margin-top:18px;padding-top:18px;border-top:1px solid #eee;
+    text-align:center;font-size:13px;color:#888;
+  }
+  .form-card .or b{color:#0b0b0c}
+  @media(max-width:900px){
+    .final-grid{grid-template-columns:1fr;gap:40px}
+  }
+
+  /* ====== FOOTER ====== */
+  footer{background:#08090a;color:#7a7a76;padding:50px 0 90px;font-size:13.5px;border-top:1px solid #1c1c1f}
+  footer .grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;margin-bottom:40px}
+  footer h5{color:#fff;font-size:13px;text-transform:uppercase;letter-spacing:.14em;margin-bottom:16px;font-weight:700}
+  footer ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+  footer .legal{padding-top:24px;border-top:1px solid #1c1c1f;display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;font-size:12.5px}
+  footer .legal a{color:#1dbf63}
+  @media(max-width:820px){
+    footer .grid{grid-template-columns:1fr;gap:30px}
+    footer{padding-bottom:120px}
+  }
+
+  /* ====== STICKY MOBILE CTA ====== */
+  .sticky{
+    display:none;
+    position:fixed;bottom:14px;left:14px;right:14px;z-index:90;
+    gap:10px;
+  }
+  .sticky .btn{flex:1;justify-content:center;padding:15px 18px;box-shadow:0 10px 30px -8px rgba(0,0,0,.35)}
+  @media(max-width:820px){
+    .sticky{display:flex}
+  }
+
+  /* Floating WA on desktop */
+  .floatwa{
+    position:fixed;bottom:24px;right:24px;z-index:90;
+    width:60px;height:60px;border-radius:50%;
+    background:#1dbf63;color:#fff;display:grid;place-items:center;
+    box-shadow:0 14px 30px -8px rgba(29,191,99,.6);
+    transition:transform .2s ease;
+  }
+  .floatwa:hover{transform:scale(1.08)}
+  @media(max-width:820px){.floatwa{display:none}}
+
+  /* utils */
+  .reveal{opacity:0;transform:translateY(20px);transition:opacity .8s ease, transform .8s ease}
+  .reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="row"><span><span class="dot"></span>Open now · Replying on WhatsApp</span></div>
+    <div class="row">
+      <a class="phone" href="tel:+971522413910">+971 52 241 3910</a>
+    </div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="wrap">
+    <a href="#" class="logo">
+      <span class="mark">U</span>
+      <span>UAE Furniture Buyers<small>USED · PRE-OWNED · APPLIANCES</small></span>
+    </a>
+    <div class="nav-links">
+      <a href="#buy">What we buy</a>
+      <a href="#how">How it works</a>
+      <a href="#why">Why us</a>
+      <a href="#areas">Areas</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-cta">
+      <a class="btn btn-call" href="tel:+971522413910">Call</a>
+      <a class="btn btn-wa" href="https://wa.me/971522413910" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4 0 1.4 1 2.8 1.2 3 .1.2 2.1 3.2 5.1 4.5 1.8.8 2.5.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.1-1.4 0-.1-.2-.2-.5-.3zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.1-1.3c1.4.8 3.1 1.3 4.9 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
+        WhatsApp
+      </a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <span class="pill"><span class="live"></span>Replying within 5 minutes · 7 days a week</span>
+        <h1>Sell your used furniture <span class="hl">fast</span> — anywhere in the UAE.</h1>
+        <p class="sub">Send a few photos on WhatsApp. We give you a fair quote, schedule pickup, and pay you on the spot. No middlemen, no waiting.</p>
+
+        <div class="hero-ctas">
+          <a class="btn btn-wa" href="https://wa.me/971522413910?text=Hi%2C%20I%20want%20to%20sell%20used%20furniture" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4 0 1.4 1 2.8 1.2 3 .1.2 2.1 3.2 5.1 4.5 1.8.8 2.5.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.1-1.4 0-.1-.2-.2-.5-.3zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.1-1.3c1.4.8 3.1 1.3 4.9 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
+            WhatsApp Quote
+          </a>
+          <a class="btn btn-ghost" href="tel:+971522413910">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg>
+            Call +971 52 241 3910
+          </a>
+        </div>
+
+        <div class="trust-row">
+          <div class="item"><div class="k">5 min</div><div class="v">Response</div></div>
+          <div class="item"><div class="k">Same day</div><div class="v">Pickup</div></div>
+          <div class="item"><div class="k">UAE wide</div><div class="v">All Emirates</div></div>
+          <div class="item"><div class="k">Cash</div><div class="v">On Pickup</div></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-card">
+          <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=900&q=80" alt="Modern living room sofa">
+          <div class="meta">
+            <span><b>Villa clearance · Dubai Marina</b><br><span style="color:#888;font-size:12px">Pickup completed in 3 hours</span></span>
+            <span class="ok">✓ PAID</span>
+          </div>
+        </div>
+        <div class="hero-float f1">
+          <div class="av">A</div>
+          <div>
+            <b>"Came same evening."</b>
+            <small>Ahmed · Jumeirah</small>
+          </div>
+        </div>
+        <div class="hero-float f2">
+          <div class="av gold">M</div>
+          <div>
+            <b>"Best price I got."</b>
+            <small>Maria · Sharjah</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- STRIP -->
+<div class="strip">
+  <div class="strip-track">
+    <span>Sofas <span class="sep">✦</span></span>
+    <span>Beds & Mattresses <span class="sep">✦</span></span>
+    <span>Dining Sets <span class="sep">✦</span></span>
+    <span>Wardrobes <span class="sep">✦</span></span>
+    <span>Office Furniture <span class="sep">✦</span></span>
+    <span>Appliances <span class="sep">✦</span></span>
+    <span>Full Villa Clearance <span class="sep">✦</span></span>
+    <span>Hotel Furniture <span class="sep">✦</span></span>
+    <span>Sofas <span class="sep">✦</span></span>
+    <span>Beds & Mattresses <span class="sep">✦</span></span>
+    <span>Dining Sets <span class="sep">✦</span></span>
+    <span>Wardrobes <span class="sep">✦</span></span>
+    <span>Office Furniture <span class="sep">✦</span></span>
+    <span>Appliances <span class="sep">✦</span></span>
+    <span>Full Villa Clearance <span class="sep">✦</span></span>
+    <span>Hotel Furniture <span class="sep">✦</span></span>
+  </div>
+</div>
+
+<!-- WHAT WE BUY -->
+<section id="buy">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">What we buy</div>
+      <h2 class="title">Everything you want to <span class="hl">get rid of.</span></h2>
+      <p>From a single sofa to a whole villa — apartments, offices, hotels. If it's furniture or an appliance, send us a photo.</p>
+    </div>
+
+    <div class="buy-grid">
+      <a class="buy reveal" href="https://wa.me/971522413910" target="_blank">
+        <span class="tag">Most asked</span>
+        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&q=80" alt="Used sofa">
+        <div class="label"><h3>Sofas</h3><span>L-shape · 2-seat · 3-seat</span></div>
+      </a>
+      <a class="buy reveal" href="https://wa.me/971522413910" target="_blank">
+        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=600&q=80" alt="Bed">
+        <div class="label"><h3>Beds & Mattresses</h3><span>King · Queen · Single</span></div>
+      </a>
+      <a class="buy reveal" href="https://wa.me/971522413910" target="_blank">
+        <img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?w=600&q=80" alt="Dining table">
+        <div class="label"><h3>Dining Tables</h3><span>4 · 6 · 8 seaters</span></div>
+      </a>
+      <a class="buy reveal" href="https://wa.me/971522413910" target="_blank">
+        <img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=600&q=80" alt="Wardrobe">
+        <div class="label"><h3>Wardrobes</h3><span>Sliding · Hinged · Built-in</span></div>
+      </a>
+      <a class="buy reveal" href="https://wa.me/971522413910" target="_blank">
+        <span class="tag">Bulk</span>
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80" alt="Office furniture">
+        <div class="label"><h3>Office Furniture</h3><span>Desks · Chairs · Cabinets</span></div>
+      </a>
+      <a class="buy reveal" href="https://wa.me/971522413910" target="_blank">
+        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80" alt="Appliances">
+        <div class="label"><h3>Appliances</h3><span>Fridge · Washer · AC</span></div>
+      </a>
+      <a class="buy reveal" href="https://wa.me/971522413910" target="_blank">
+        <span class="tag">Best value</span>
+        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=600&q=80" alt="Villa furniture">
+        <div class="label"><h3>Villa Clearance</h3><span>Full house pickup</span></div>
+      </a>
+      <a class="buy reveal" href="https://wa.me/971522413910" target="_blank">
+        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600&q=80" alt="Hotel furniture">
+        <div class="label"><h3>Hotel Furniture</h3><span>Bulk rooms · Lobby items</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how" class="how">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow" style="color:#a3a39e">How it works</div>
+      <h2 class="title">Three steps. <span class="hl">No paperwork.</span></h2>
+      <p>You don't need to clean, fix, or move anything. Just send photos. We do the rest.</p>
+    </div>
+
+    <div class="steps">
+      <div class="step reveal">
+        <div class="ico">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+        </div>
+        <div class="num">01</div>
+        <h3>Send photos</h3>
+        <p>Snap a few pictures of what you want to sell and message us on WhatsApp. No measurements, no listings, no negotiating with strangers.</p>
+      </div>
+      <div class="step reveal">
+        <div class="ico">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+        </div>
+        <div class="num">02</div>
+        <h3>Get a fair quote</h3>
+        <p>We reply within minutes with a straight price — no lowballing, no "let me see when I come." What we quote is what you get.</p>
+      </div>
+      <div class="step reveal">
+        <div class="ico">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17h14M5 17a2 2 0 1 0 4 0M15 17a2 2 0 1 0 4 0M3 7h11l2 5h3v5"/></svg>
+        </div>
+        <div class="num">03</div>
+        <h3>Pickup & paid</h3>
+        <p>Our team comes the same day if you need. We carry everything down, load the truck, and pay you cash before we leave.</p>
+      </div>
+    </div>
+
+    <div class="how-cta reveal">
+      <h4>Ready in 30 seconds?</h4>
+      <p>Just send a photo — we'll handle the rest.</p>
+      <a class="btn btn-wa" href="https://wa.me/971522413910" target="_blank">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4 0 1.4 1 2.8 1.2 3 .1.2 2.1 3.2 5.1 4.5 1.8.8 2.5.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.1-1.4 0-.1-.2-.2-.5-.3zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.1-1.3c1.4.8 3.1 1.3 4.9 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
+        Start on WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="why" class="why">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Why us</div>
+      <h2 class="title">Not your typical <span class="hl">Facebook buyer.</span></h2>
+      <p>You've seen the ads. You've messaged ten people. Half don't reply, the rest show up late and try to drop the price. We do this differently.</p>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-feat">
+        <div class="feat reveal">
+          <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+          <h4>Same-day pickup</h4>
+          <p>Message in the morning, gone by evening. We come when we say we will.</p>
+        </div>
+        <div class="feat reveal">
+          <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+          <h4>Fair, fixed prices</h4>
+          <p>The quote on WhatsApp is the price you get. No "let me look first" games.</p>
+        </div>
+        <div class="feat reveal">
+          <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <h4>Professional team</h4>
+          <p>Real workers, uniforms, proper trucks. No random vans showing up.</p>
+        </div>
+        <div class="feat reveal">
+          <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <h4>UAE-wide service</h4>
+          <p>Dubai, Sharjah, Ajman, Abu Dhabi, Al Ain, RAK, Fujairah. All emirates.</p>
+        </div>
+        <div class="feat reveal">
+          <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg></div>
+          <h4>Zero hassle</h4>
+          <p>No measuring, no cleaning, no fixing. Leave it where it is. We handle everything.</p>
+        </div>
+        <div class="feat reveal">
+          <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div>
+          <h4>Direct WhatsApp</h4>
+          <p>You talk to the same person from quote to pickup. No call centres, no holding.</p>
+        </div>
+      </div>
+
+      <div class="why-side reveal">
+        <div class="quote-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"Sold our entire 3-bedroom villa in one afternoon. They came at 4pm, paid cash, gone by 7pm. I wish I'd called them first."</blockquote>
+          <div class="who">
+            <div class="av">F</div>
+            <div>
+              <b>Fatima H.</b>
+              <small>Villa clearance · Mirdif</small>
+            </div>
+          </div>
+        </div>
+        <div class="why-stats">
+          <div class="s"><b>4,200+</b><span>Pickups</span></div>
+          <div class="s"><b>4.9/5</b><span>Avg Rating</span></div>
+          <div class="s"><b>7</b><span>Emirates</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRANSFORM (BEFORE/AFTER) -->
+<section class="transform">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow" style="color:#a3a39e">The transformation</div>
+      <h2 class="title">From cluttered <span class="hl">to clear</span> — in one visit.</h2>
+      <p>Drag the slider. What took years to accumulate, we handle in an afternoon.</p>
+    </div>
+
+    <div class="ba-wrap reveal" id="ba">
+      <img src="https://images.unsplash.com/photo-1558997519-83ea9252edf8?w=1400&q=80" alt="Before — cluttered room" class="ba-before">
+      <img src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=1400&q=80" alt="After — clear room" class="ba-after" id="baAfter">
+      <div class="ba-handle" id="baHandle"></div>
+      <div class="ba-label before">Before</div>
+      <div class="ba-label after">After</div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="review-badge"><span class="stars">★★★★★</span> Rated 4.9 · 400+ reviews on WhatsApp & Google</div>
+      <h2 class="title">Real people. <span class="hl">Real pickups.</span></h2>
+      <p>From single-item sales to full villa clearances — here's what UAE residents are saying.</p>
+    </div>
+
+    <div class="review-grid">
+      <div class="rev reveal">
+        <div class="stars">★★★★★</div>
+        <p>Was dreading moving day. Messaged them at 9am with a photo of my sofa and bed. They picked up by 2pm and paid cash. Honestly couldn't have been easier.</p>
+        <div class="who"><div class="av">RK</div><div><b>Rohit K.</b><small>JLT, Dubai</small></div></div>
+      </div>
+      <div class="rev reveal">
+        <div class="stars">★★★★★</div>
+        <p>Tried selling on Dubizzle for two weeks — endless time-wasters. These guys gave a fair price on WhatsApp, came the next day, that was it.</p>
+        <div class="who"><div class="av">SA</div><div><b>Sarah A.</b><small>Al Nahda, Sharjah</small></div></div>
+      </div>
+      <div class="rev reveal">
+        <div class="stars">★★★★★</div>
+        <p>Cleared out my entire office — 14 desks, chairs, cabinets. Two trucks, three guys, done in 90 minutes. Paid me before they left.</p>
+        <div class="who"><div class="av">OM</div><div><b>Omar M.</b><small>Business Bay</small></div></div>
+      </div>
+      <div class="rev reveal">
+        <div class="stars">★★★★★</div>
+        <p>Polite team. Carried everything down 4 floors without a single scratch on the walls. Even swept up after. Will recommend to everyone.</p>
+        <div class="who"><div class="av">LP</div><div><b>Lina P.</b><small>Abu Dhabi</small></div></div>
+      </div>
+      <div class="rev reveal">
+        <div class="stars">★★★★★</div>
+        <p>Best part — they actually showed up. Two other buyers ghosted me. These ones replied in 3 minutes and were here that evening.</p>
+        <div class="who"><div class="av">YK</div><div><b>Yusuf K.</b><small>Ajman</small></div></div>
+      </div>
+      <div class="rev reveal">
+        <div class="stars">★★★★★</div>
+        <p>Quoted me on WhatsApp, came, paid exactly what they said. No "actually it's worth less now that I see it" nonsense. Refreshing.</p>
+        <div class="who"><div class="av">DN</div><div><b>Diana N.</b><small>Dubai Marina</small></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AREAS -->
+<section id="areas" class="areas">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Service areas</div>
+      <h2 class="title">We pick up <span class="hl">anywhere in the UAE.</span></h2>
+      <p>Same-day across Dubai. Next-day across all other emirates. No location too far, no building too tall.</p>
+    </div>
+
+    <div class="areas-grid">
+      <div class="area-list reveal">
+        <div class="area">Dubai <span class="chk">✓</span></div>
+        <div class="area">Sharjah <span class="chk">✓</span></div>
+        <div class="area">Abu Dhabi <span class="chk">✓</span></div>
+        <div class="area">Ajman <span class="chk">✓</span></div>
+        <div class="area">Al Ain <span class="chk">✓</span></div>
+        <div class="area">Ras Al Khaimah <span class="chk">✓</span></div>
+        <div class="area">Fujairah <span class="chk">✓</span></div>
+        <div class="area">Umm Al Quwain <span class="chk">✓</span></div>
+      </div>
+
+      <div class="area-map reveal">
+        <div class="m-eyebrow">Coverage map</div>
+        <h3>Seven emirates, <i>one number.</i></h3>
+        <div class="pin-list">
+          <div class="pin"><span class="dot"></span>Dubai — <span style="color:#a3a39e">same day pickup</span></div>
+          <div class="pin"><span class="dot"></span>Sharjah & Ajman — <span style="color:#a3a39e">same day pickup</span></div>
+          <div class="pin"><span class="dot"></span>Abu Dhabi & Al Ain — <span style="color:#a3a39e">next day pickup</span></div>
+          <div class="pin"><span class="dot"></span>RAK · Fujairah · UAQ — <span style="color:#a3a39e">within 48 hours</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section id="contact" class="final">
+  <div class="wrap">
+    <div class="final-grid">
+      <div class="reveal">
+        <h2>Send a photo. <span class="hl">Get paid today.</span></h2>
+        <p class="lead">No forms required. No back-and-forth. Open WhatsApp, send the picture, get your quote in minutes.</p>
+
+        <div class="final-ctas">
+          <a class="btn btn-wa" href="https://wa.me/971522413910?text=Hi%2C%20I%20want%20to%20sell%20used%20furniture" target="_blank">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4 0 1.4 1 2.8 1.2 3 .1.2 2.1 3.2 5.1 4.5 1.8.8 2.5.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.1-1.4 0-.1-.2-.2-.5-.3zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.1-1.3c1.4.8 3.1 1.3 4.9 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
+            WhatsApp +971 52 241 3910
+          </a>
+          <a class="btn btn-call" href="tel:+971522413910">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg>
+            Call now
+          </a>
+        </div>
+
+        <div class="final-meta">
+          <span><span class="d"></span>Open 8am – 10pm · 7 days</span>
+          <span><span class="d"></span>Cash on pickup</span>
+          <span><span class="d"></span>English · Arabic · Hindi · Urdu</span>
+        </div>
+      </div>
+
+      <div class="form-card reveal">
+        <h3>Or get a quick quote</h3>
+        <span class="lab">Prefer a form? Fill this and we'll WhatsApp you back.</span>
+        <form id="quoteForm" onsubmit="return submitQuote(event)">
+          <label for="name">Your name</label>
+          <input id="name" type="text" placeholder="e.g. Ahmed" required>
+
+          <label for="phone">WhatsApp number</label>
+          <input id="phone" type="tel" placeholder="+971 50 000 0000" required>
+
+          <label for="type">What are you selling?</label>
+          <select id="type" required>
+            <option value="">Select an option</option>
+            <option>Single item (sofa, bed, etc.)</option>
+            <option>A few items</option>
+            <option>Full apartment</option>
+            <option>Full villa</option>
+            <option>Office furniture</option>
+            <option>Appliances only</option>
+          </select>
+
+          <label for="area">Pickup area</label>
+          <input id="area" type="text" placeholder="e.g. Dubai Marina" required>
+
+          <button type="submit" class="submit">Get my quote on WhatsApp</button>
+        </form>
+        <div class="or">or message us directly — <b>+971 52 241 3910</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <div class="logo" style="color:#fff;margin-bottom:14px"><span class="mark">U</span><span>UAE Furniture Buyers</span></div>
+        <p style="max-width:380px">We buy used furniture, appliances, and full-home contents across the UAE. Family-run, fast-responding, fair prices. No middlemen.</p>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="tel:+971522413910">+971 52 241 3910</a></li>
+          <li><a href="https://wa.me/971522413910">WhatsApp us</a></li>
+          <li>Open 8am – 10pm · 7 days</li>
+        </ul>
+      </div>
+      <div>
+        <h5>We buy</h5>
+        <ul>
+          <li>Sofas & Couches</li>
+          <li>Beds & Mattresses</li>
+          <li>Dining & Office</li>
+          <li>Appliances</li>
+          <li>Full villa clearance</li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© 2026 UAE Furniture Buyers. All rights reserved.</span>
+      <span>Built for fast pickup · <a href="https://wa.me/971522413910">Talk to us</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- STICKY MOBILE CTA -->
+<div class="sticky">
+  <a class="btn btn-wa" href="https://wa.me/971522413910" target="_blank">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4 0 1.4 1 2.8 1.2 3 .1.2 2.1 3.2 5.1 4.5 1.8.8 2.5.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.1-1.4 0-.1-.2-.2-.5-.3zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.1-1.3c1.4.8 3.1 1.3 4.9 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
+    WhatsApp
+  </a>
+  <a class="btn btn-call" href="tel:+971522413910">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg>
+    Call
+  </a>
+</div>
+
+<!-- Floating WhatsApp (desktop) -->
+<a class="floatwa" href="https://wa.me/971522413910" target="_blank" aria-label="WhatsApp us">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4 0 1.4 1 2.8 1.2 3 .1.2 2.1 3.2 5.1 4.5 1.8.8 2.5.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.1-1.4 0-.1-.2-.2-.5-.3zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.1-1.3c1.4.8 3.1 1.3 4.9 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
+</a>
+
+<script>
+  // Reveal on scroll
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  },{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  // Before/After slider
+  const ba = document.getElementById('ba');
+  const baAfter = document.getElementById('baAfter');
+  const baHandle = document.getElementById('baHandle');
+  let dragging = false;
+
+  function setPos(x){
+    const r = ba.getBoundingClientRect();
+    let p = ((x - r.left)/r.width)*100;
+    p = Math.max(2, Math.min(98, p));
+    baAfter.style.clipPath = `inset(0 0 0 ${p}%)`;
+    baHandle.style.left = p + '%';
+  }
+  ba.addEventListener('mousedown', e=>{dragging=true;setPos(e.clientX)});
+  window.addEventListener('mousemove', e=>{if(dragging)setPos(e.clientX)});
+  window.addEventListener('mouseup', ()=>dragging=false);
+  ba.addEventListener('touchstart', e=>{dragging=true;setPos(e.touches[0].clientX)},{passive:true});
+  window.addEventListener('touchmove', e=>{if(dragging)setPos(e.touches[0].clientX)},{passive:true});
+  window.addEventListener('touchend', ()=>dragging=false);
+
+  // Form → WhatsApp
+  function submitQuote(e){
+    e.preventDefault();
+    const name = document.getElementById('name').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const type = document.getElementById('type').value;
+    const area = document.getElementById('area').value.trim();
+    const msg = `Hi, I'd like a quote.%0A%0AName: ${name}%0APhone: ${phone}%0AItems: ${type}%0AArea: ${area}`;
+    window.open(`https://wa.me/971522413910?text=${msg}`,'_blank');
+    return false;
+  }
+</script>
+
+</body>
+</html>
